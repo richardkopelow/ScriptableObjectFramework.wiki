@@ -7,6 +7,7 @@
 ## Handling Events
 1. Place a handler of the appropriate type on the listening GameObject.
 2. Link handler code through the Unity event in the Handler script.
+[[/Images/HandleEvent.png|width=500px|alt=CreateEvent]]
 
 ## Firing Events
 1. Reference the event in the firing script.
