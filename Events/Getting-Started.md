@@ -7,8 +7,14 @@
 ## Handling Events
 1. Place a handler of the appropriate type on the listening GameObject.
 2. Link handler code through the Unity event in the Handler script.
-[[/Images/HandleEvent.png|width=500px|alt=CreateEvent]]
+[[/Images/HandleEvent.PNG|width=500px|alt=CreateEvent]]
 
 ## Firing Events
 1. Reference the event in the firing script.
 2. Call the `Fire` function.
+
+## Referencing Events
+1. Define a public Event of the type you want. *i.e. FloatEvent*
+[[/Images/EventLink.png|width=500px|alt=EventLink]]
+2. Click the arrow icon to the left of the field to set it to either an SO for the event or an event handler.
+3. In the editor, link the field to the target.
