@@ -1,8 +1,8 @@
 # Welcome to the Scriptable Object Framework wiki!
 
 ## Events
-* Getting Started
-* Extending the framework
+* [Getting Started](/Events/Getting-Started.md)
+* [Extending the framework](/Events/Extending.md)
 
 ## Variables
 * Getting Started
