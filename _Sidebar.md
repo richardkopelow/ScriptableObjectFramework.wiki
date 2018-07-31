@@ -1,5 +1,5 @@
 [Home](/richardkopelow/ScriptableObjectFramework/wiki/Home)  
 * Events  
-  * [Getting Started](/richardkopelow/ScriptableObjectFramework/wiki/Getting-Started)
-  * [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Extending)
+  * [Getting Started](/richardkopelow/ScriptableObjectFramework/wiki/Events-Getting-Started)
+  * [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Events-Extending)
 * Variables
