@@ -35,7 +35,7 @@ public class ByteEvent : BaseEvent<byte, ByteEventBacking, ByteEventHandler> { }
 
 ## Custom Property Drawer
 Custom property drawers are used to clean up the look of Event Fields in the editor while maintaining the flexibility gained by using an Event Field rather than simply referencing the Event Backing.
-1. Open `Events/Editor/BaseEventDrawer.cs`.
+1. Define a class that inherits from `EventDrawer`. (This need only be done once, it can be used for all custom variables)
 2. Add a `CustomPropertyDrawer` attribute to the `EventDrawer` class.
 ```C#
 [CustomPropertyDrawer(typeof(ByteEvent))]

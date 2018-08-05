@@ -20,7 +20,7 @@ public class ByteValue : BaseValue<byte, ByteVariable> { }
 
 ## Custom Property Drawer
 Custom property drawers are used to clean up the look of Value Fields in the editor while maintaining the flexibility gained by using a Value rather than simply referencing the SO Variable.
-1. Open `Events/Variables/ValueDrawer.cs`.
+1. Define a class that inherits from `ValueDrawer`. (This need only be done once, it can be used for all custom variables)
 2. Add a `CustomPropertyDrawer` attribute to the `ValueDrawer` class.
 ```C#
 [CustomPropertyDrawer(typeof(ByteValue))]
