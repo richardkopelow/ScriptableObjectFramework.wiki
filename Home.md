@@ -6,4 +6,4 @@
 
 ## Variables
 * [Getting Started](/richardkopelow/ScriptableObjectFramework/wiki/Variables-Getting-Started)
-* Extending the framework
+* [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Variables-Extending)
