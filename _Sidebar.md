@@ -4,3 +4,4 @@
   * [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Events-Extending)
 * Variables
   * [Getting Started](/richardkopelow/ScriptableObjectFramework/wiki/Variables-Getting-Started)
+  * [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Variables-Extending)
