@@ -14,7 +14,16 @@
 2. Call the `Fire` function.
 
 ## Referencing Events
-1. Define a public Event of the type you want. *i.e. FloatEvent*
+1. Define a public Event of the type you want.
+```C#
+public FloatEvent DamageDealt;
+```
 [[/Images/EventLink.png|width=500px|alt=EventLink]]
 2. Click the arrow icon to the left of the field to set it to either an SO for the event or an event handler.
 3. In the editor, link the field to the target.
+
+## Manually firing events
+1. Click on the event object in the project.
+2. Give a value to pass to the event when fired.
+3. Click the Fire button.
+[[/Images/FireEvent.PNG|width=500px|FireEvent]]
