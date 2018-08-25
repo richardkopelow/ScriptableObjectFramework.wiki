@@ -11,7 +11,7 @@
 [[/Images/HandleEvent.PNG|width=500px|alt=CreateEvent]]  
 ### In Project
 1. Link handler code directly in the Event  
-
+[[/Images/LinkingEventCode.PNG|width=500px|alt=CreateEvent]]
 
 ## Referencing Events
 1. Define a public Event of the type you want.
@@ -30,4 +30,4 @@ public FloatEvent DamageDealt;
 1. Click on the event object in the project.
 2. Give a value to pass to the event when fired.
 3. Click the Fire button.  
-[[/Images/FireEvent.PNG|width=500px|FireEvent]]
+[[/Images/|width=500px|FireEvent]]

@@ -1,21 +1,21 @@
 # Events - Extending
 Extending the event system to make events that pass around any datatype is simple, you need only extend four classes.
 
-## Event Backing
-The Event Backing stores registered event handlers and triggers them all when the event is fired.
-1. Inherit from `BaseEventBacking<T>` with `T` being the type you want to be the event argument.
-2. Give it a `CreateAssetMenu` attribute.
-```C#
-[CreateAssetMenu(fileName = "NewByteEvent", menuName = "Scriptable Objects/Events/Byte")]
-public class ByteEvent : BaseEventHandler<byte> {}
-```
-
 ## Unity Event
 Unity Events are used by the Event Handler classes as a convenient way to connect events to script functionality.
 1. Inherit from `UnityEvent<T>` with `T` being the type you want.
 ```C#
 public class ByteUnityEvent : UnityEvent<byte> {}
 ``` 
+
+## Event Backing
+The Event Backing stores registered event handlers and triggers them all when the event is fired.
+1. Inherit from `BaseEventBacking<T, Y>` with `T` being the type you want to be the event argument, and `Y` being a UnityEvent of the same datatype.
+2. Give it a `CreateAssetMenu` attribute.
+```C#
+[CreateAssetMenu(fileName = "NewByteEvent", menuName = "Scriptable Objects/Events/Byte")]
+public class ByteEvent : BaseEventHandler<byte, ByteUnityEvent> {}
+```
 
 ## Event Handler
 The Event Handler is a script added to Game Objects that are meant to receive events. They act a the connection between Event Backings and the code that should execute on the event.
