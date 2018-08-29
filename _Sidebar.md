@@ -7,7 +7,7 @@
   * [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Variables-Extending)
 * Conditions
   * [Getting Started](/richardkopelow/ScriptableObjectFramework/wiki/Conditions-Getting-Started)
-  * [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Condtions-Extending)
+  * [Extending the framework](/richardkopelow/ScriptableObjectFramework/wiki/Conditions-Extending)
 * Extras
   * GUI Elements
   * Systems
